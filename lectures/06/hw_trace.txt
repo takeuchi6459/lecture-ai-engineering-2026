@@ -1,0 +1,25 @@
+[server] glossary: コマンドで起動（uv run python -m app.mcp_server）
+[model] gemini-3.5-flash-lite
+[tools] MCP サーバー（app/mcp_servers.json）
+第2回では、**「ファインチューニングとLoRA」**について学びます。
+
+具体的な学習内容は以下の通りです：
+
+1. **事前学習とファインチューニング**
+   - 事前学習とファインチューニングの違いを理解し、どんな場面でファインチューニングが向くのか（出力形式や口調の調整など）を学びます。
+2. **PEFTとLoRAの考え方**
+   - 全パラメータを更新するのではなく、小さな低ランク行列だけを学習する「LoRA」の仕組みを理解し、メモリやストレージを抑えて効率的に学習する方法を学びます。
+3. **演習（Google Colab）**
+   - 小さなモデル（Qwen3.5-0.8Bなど）を使い、架空のFAQデータを用いたLoRA学習を実際に体験します。出力形式の遵守率や過学習への注意点などを確かめます。
+
+関連する回：第2回
+
+--- trace ---
+[tool call]   glossary_get_lecture_summary({'lecture': 2})
+[tool return] glossary_get_lecture_summary -> # 第2回 ファインチューニングとLoRA
+
+## この回のねらい
+
+- 事前学習とファインチューニングの違い、ファインチューニングが向く場面と向かない場面を理解する
+- LoRAの考え方を理解し、Google Colab上で小さなモデルを…
+[usage] 入力 1,274 tokens / 出力 228 tokens / モデル応答 2 回
